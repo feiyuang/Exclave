@@ -935,8 +935,8 @@ fun buildV2RayConfig(
                                                     val overrideFingerprint = DataStore.overrideUTLSFingerprintForREALITY
                                                     if (overrideFingerprint.isNotEmpty()) {
                                                         fingerprint = overrideFingerprint
-                                                    } else if (bean.realityFingerprint.isNotEmpty()) {
-                                                        fingerprint = bean.realityFingerprint
+                                                    } else if (bean.utlsFingerprint.isNotEmpty()) {
+                                                        fingerprint = bean.utlsFingerprint
                                                     }
                                                 }
                                                 if (DataStore.realityDisableX25519Mlkem768 || bean.realityDisableX25519Mlkem768 && !forExport) {
@@ -1692,8 +1692,8 @@ fun buildV2RayConfig(
                                                 val overrideFingerprint = DataStore.overrideUTLSFingerprintForREALITY
                                                 if (overrideFingerprint.isNotEmpty()) {
                                                     fingerprint = overrideFingerprint
-                                                } else if (bean.realityFingerprint.isNotEmpty()) {
-                                                    fingerprint = bean.realityFingerprint
+                                                } else if (bean.utlsFingerprint.isNotEmpty()) {
+                                                    fingerprint = bean.utlsFingerprint
                                                 }
                                                 if (DataStore.realityDisableX25519Mlkem768 || bean.realityDisableX25519Mlkem768 && !forExport) {
                                                     disableX25519MLKEM768 = true
